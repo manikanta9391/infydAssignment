@@ -1,0 +1,86 @@
+.div-container{
+    height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    
+}
+.main-container{
+    width: 90%;
+   margin: auto;
+    height: 90%;
+    display: flex;
+    gap: 10px;
+}
+.form-section{
+    flex: 7;
+   display: grid;
+   place-items: center;
+   
+}
+.notification-section{
+    flex: 9;
+    height: 100%;
+    background-color:pink;
+    padding: 10px;
+    padding-left: 20px;
+}
+h2{
+    text-align: center;
+    
+}
+.notification-section>h1{
+    letter-spacing: 1px;
+}
+.form-div{
+    width: 80%;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+   padding: 20px;
+   border-radius: 20px;
+}
+input{
+    margin-left: 20px;
+    border: 2px solid silver;
+}
+.button-div{
+    width: 90%;
+    display: grid;place-items: center;
+    margin-top: 30px;
+}
+.button-div>button{
+    width: inherit;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: blueviolet;
+    color: white;
+    font-weight: 600;
+}
+.button-group{
+ display: grid;
+ 
+}
+input[type='button']{
+    width: 40%;
+    padding: 7px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: white;
+}
+label{
+    font-size: 15px;
+    font-weight: 500;
+}
+input[type='text']{
+    margin-top: 15px;
+    border-radius: 7px;
+    padding: 7px;
+    width: 75%;
+    padding-left: 20px;
+}
+form>div{
+   margin-bottom: 10px;
+}
+input:focus{
+    outline: none;
+}
